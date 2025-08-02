@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Transport Toulousain</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+      integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+      integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+      crossorigin=""
+    />
+    <script
+      defer
+      src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+      integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+      crossorigin=""
+    ></script>
+    <script defer src="script.js"></script>
+  </head>
+  <body>
+    <section>
+      <label for="depart">Arrêt de départ:</label><br />
+      <input
+        type="text"
+        id="depart"
+        name="depart"
+        list="departSuggestions"
+      /><br />
+      <datalist id="departSuggestions"> </datalist>
+      <label for="depart">Arrêt d'arrivé :</label><br />
+      <input
+        type="text"
+        id="arrive"
+        name="arrive"
+        list="arriveSuggestions"
+      /><br />
+      <datalist id="arriveSuggestions"> </datalist><br />
+
+      <button id="boutton1">Voir les itinéraires</button>
+      <button id="bouttonCarte">Voir la carte</button>
+      <button id="btnRefresh"><i class="fa-solid fa-arrows-rotate"></i></button>
+      <article class="tableau1">
+        <table id="table1">
+          <thead id="head1"></thead>
+          <tbody id="body1"></tbody>
+        </table>
+      </article>
+      <br />
+      <article class="tableau">
+        <table id="table">
+          <thead id="head"></thead>
+          <tbody id="body"></tbody>
+        </table>
+      </article>
+      <article>
+        <label for="arret"
+          >Indiquer un arrêt pour connaitre tout ses horaires:</label
+        ><br />
+        <input
+          type="text"
+          id="arret"
+          name="arret"
+          list="arretSuggestions"
+        /><br />
+        <datalist id="arretSuggestions"> </datalist><br />
+        <button id="btnHoraire">Voir les horaires</button>
+        <table id="table2">
+          <thead id="head2"></thead>
+          <tbody id="body2"></tbody>
+        </table>
+      </article>
+      <br />
+      <div id="map"></div>
+    </section>
+  </body>
+</html>
